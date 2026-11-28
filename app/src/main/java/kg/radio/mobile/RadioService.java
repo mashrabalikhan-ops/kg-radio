@@ -2,7 +2,6 @@ package kg.radio.mobile;
 import android.app.PendingIntent;
 import android.content.Intent;
 import android.os.*;
-import androidx.annotation.Nullable;
 import androidx.media3.common.*;
 import androidx.media3.common.util.UnstableApi;
 import androidx.media3.datasource.DefaultHttpDataSource;
@@ -22,7 +21,7 @@ public class RadioService extends MediaSessionService {
   player.setAudioAttributes(new AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MUSIC).build(),true);
   player.setHandleAudioBecomingNoisy(true);player.setWakeMode(C.WAKE_MODE_NETWORK);
   player.addListener(new Player.Listener(){
-   @Override public void onMediaItemTransition(@Nullable MediaItem item,int reason){String id=item==null?"":item.mediaId;if(!activeId.equals(id)){activeId=id;retries=0;}watch();}
+   @Override public void onMediaItemTransition(MediaItem item,int reason){String id=item==null?"":item.mediaId;if(!activeId.equals(id)){activeId=id;retries=0;}watch();}
    @Override public void onPlaybackStateChanged(int state){watch();if(state==Player.STATE_READY&&player.getPlayWhenReady()){MediaItem item=player.getCurrentMediaItem();if(item!=null&&item.localConfiguration!=null)getSharedPreferences("radio",0).edit().putString("good:"+item.mediaId,item.localConfiguration.uri.toString()).putString("last",item.mediaId).apply();}}
    @Override public void onPlayWhenReadyChanged(boolean value,int reason){watch();}
    @Override public void onPlayerError(PlaybackException e){handler.post(()->{if(player!=null&&player.getPlayWhenReady())retry();});}
@@ -36,6 +35,6 @@ public class RadioService extends MediaSessionService {
   String previous=old.localConfiguration==null?"":old.localConfiguration.uri.toString();int i=urls.indexOf(previous);String next=urls.get((i+1)%urls.size());retries++;switching=true;
   player.setMediaItem(old.buildUpon().setUri(next).build());player.prepare();player.play();switching=false;watch();
  }
- @Nullable @Override public MediaSession onGetSession(MediaSession.ControllerInfo c){return session;}
+ @Override public MediaSession onGetSession(MediaSession.ControllerInfo c){return session;}
  @Override public void onDestroy(){handler.removeCallbacksAndMessages(null);if(session!=null){session.release();session=null;}if(player!=null){player.release();player=null;}super.onDestroy();}
 }
