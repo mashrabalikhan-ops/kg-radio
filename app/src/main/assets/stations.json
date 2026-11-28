@@ -1,0 +1,390 @@
+[
+  {
+    "id": "abdysh",
+    "name": "Радио Абдыш-Ата",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://abdysh-ata-radio-pilot.onrender.com/",
+    "mark": "AA"
+  },
+  {
+    "id": "kg0",
+    "name": "Кыргызстан Обондору",
+    "freq": "106.5",
+    "country": "KG",
+    "urls": [
+      "https://cdn.radioplayer.kg:8443/obondoru64"
+    ],
+    "site": "https://radioplayer.kg/",
+    "mark": "KO"
+  },
+  {
+    "id": "kg1",
+    "name": "Тумар FM",
+    "freq": "96.1",
+    "country": "KG",
+    "urls": [
+      "https://radio.tumar.fm:8005/stream"
+    ],
+    "site": "https://tumar.fm/",
+    "mark": "T"
+  },
+  {
+    "id": "kg2",
+    "name": "Хит FM Кыргызстан",
+    "freq": "105.6",
+    "country": "KG",
+    "urls": [
+      "https://cdn.radioplayer.kg:8443/hitfm64"
+    ],
+    "site": "https://radioplayer.kg/",
+    "mark": "HIT"
+  },
+  {
+    "id": "kg3",
+    "name": "Ретро FM Кыргызстан",
+    "freq": "104.5",
+    "country": "KG",
+    "urls": [
+      "https://cdn.radioplayer.kg:8443/retro64"
+    ],
+    "site": "https://retrofm.kg/pryamoj-efir/",
+    "mark": "RET"
+  },
+  {
+    "id": "kg4",
+    "name": "Сүйүнчү FM",
+    "freq": "107.4",
+    "country": "KG",
+    "urls": [
+      "https://cdn.radioplayer.kg:8443/suiunchu64"
+    ],
+    "site": "https://radioplayer.kg/sujunchu-fm",
+    "mark": "С"
+  },
+  {
+    "id": "kg5",
+    "name": "Европа Плюс Кыргызстан",
+    "freq": "101.7",
+    "country": "KG",
+    "urls": [],
+    "site": "https://europaplus.kg/",
+    "mark": "E+"
+  },
+  {
+    "id": "kg6",
+    "name": "Кыргыз радиосу",
+    "freq": "106.9",
+    "country": "KG",
+    "urls": [],
+    "site": "https://news.kg/ru/wiki/kyrgyz-radiosu",
+    "mark": "КР"
+  },
+  {
+    "id": "kg7",
+    "name": "Биринчи радио",
+    "freq": "104.1",
+    "country": "KG",
+    "urls": [],
+    "site": "https://news.kg/ky/wiki/birinchi-radio",
+    "mark": "1"
+  },
+  {
+    "id": "kg8",
+    "name": "Миң Кыял FM",
+    "freq": "103.7",
+    "country": "KG",
+    "urls": [],
+    "site": "https://www.utrk.kg/live/radio",
+    "mark": "МК"
+  },
+  {
+    "id": "kg9",
+    "name": "Авторадио Кыргызстан",
+    "freq": "107.8",
+    "country": "KG",
+    "urls": [],
+    "site": "https://news.kg/ru/wiki/avtoradio-kg",
+    "mark": "АВ"
+  },
+  {
+    "id": "kg10",
+    "name": "Эл FM",
+    "freq": "89.6",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "ЭЛ"
+  },
+  {
+    "id": "kg11",
+    "name": "Aura FM",
+    "freq": "97.6",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radioplayer.kg/",
+    "mark": "A"
+  },
+  {
+    "id": "kg12",
+    "name": "Радио Sputnik Кыргызстан",
+    "freq": "89.3",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "SP"
+  },
+  {
+    "id": "kg13",
+    "name": "Радио Азаттык",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "АЗ"
+  },
+  {
+    "id": "kg14",
+    "name": "Радио ОК",
+    "freq": "100.5",
+    "country": "KG",
+    "urls": [],
+    "site": "https://okradio.kg/",
+    "mark": "OK"
+  },
+  {
+    "id": "kg15",
+    "name": "Вести FM",
+    "freq": "88.0",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "В"
+  },
+  {
+    "id": "kg16",
+    "name": "Марал радиосу",
+    "freq": "88.5",
+    "country": "KG",
+    "urls": [],
+    "site": "https://maralfm.kg/",
+    "mark": "М"
+  },
+  {
+    "id": "kg17",
+    "name": "Насыйкат FM",
+    "freq": "90.9",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "Н"
+  },
+  {
+    "id": "kg18",
+    "name": "Радио Искатель",
+    "freq": "102.1",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "И"
+  },
+  {
+    "id": "kg19",
+    "name": "Радио Мир",
+    "freq": "87.5",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "МИР"
+  },
+  {
+    "id": "kg20",
+    "name": "Радио Ош Пирим",
+    "freq": "88.0",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "ОП"
+  },
+  {
+    "id": "kg21",
+    "name": "Радио Парламент",
+    "freq": "90.2",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "П"
+  },
+  {
+    "id": "kg22",
+    "name": "Радио Пирамида",
+    "freq": "100.9",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "ПР"
+  },
+  {
+    "id": "kg23",
+    "name": "Радио Рекорд Бишкек",
+    "freq": "101.3",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radio.record.kg/",
+    "mark": "R"
+  },
+  {
+    "id": "kg24",
+    "name": "Радио Татина",
+    "freq": "106.3",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radio.menu/stations/facet/country/kg/",
+    "mark": "ТТ"
+  },
+  {
+    "id": "kg25",
+    "name": "Monte Carlo",
+    "freq": "98.1",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "MC"
+  },
+  {
+    "id": "kg26",
+    "name": "Санжыра радиосу",
+    "freq": "103.3",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "СН"
+  },
+  {
+    "id": "kg27",
+    "name": "Суусамыр FM",
+    "freq": "103.0",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "СУ"
+  },
+  {
+    "id": "kg28",
+    "name": "Тогуз-Торо FM",
+    "freq": "105.1",
+    "country": "KG",
+    "urls": [],
+    "site": "https://www.toguztorofm.com.kg/",
+    "mark": "ТТ"
+  },
+  {
+    "id": "kg29",
+    "name": "УТРК Ош радиосу",
+    "freq": "106.1",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "ОШ"
+  },
+  {
+    "id": "kg30",
+    "name": "Atom FM",
+    "freq": "106.0",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "AT"
+  },
+  {
+    "id": "kg31",
+    "name": "FON Music Radio",
+    "freq": "100.9",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "FON"
+  },
+  {
+    "id": "kg32",
+    "name": "iRadio",
+    "freq": "92.0",
+    "country": "KG",
+    "urls": [],
+    "site": "https://iradio.kg/",
+    "mark": "iR"
+  },
+  {
+    "id": "kg33",
+    "name": "Love Radio",
+    "freq": "99.6",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "LOVE"
+  },
+  {
+    "id": "kg34",
+    "name": "Manas FM",
+    "freq": "102.9",
+    "country": "KG",
+    "urls": [],
+    "site": "https://mediamanas.kg/",
+    "mark": "MF"
+  },
+  {
+    "id": "kg35",
+    "name": "NEXT (Ош)",
+    "freq": "99.3",
+    "country": "KG",
+    "urls": [],
+    "site": "",
+    "mark": "N"
+  },
+  {
+    "id": "kg36",
+    "name": "Almaz FM",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://almazfm.kg/",
+    "mark": "AL"
+  },
+  {
+    "id": "kg37",
+    "name": "Кыргызстан Обондору FOLK",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radioplayer.kg/",
+    "mark": "F"
+  },
+  {
+    "id": "kg38",
+    "name": "Кыргызстан Обондору LITE",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radioplayer.kg/",
+    "mark": "L"
+  },
+  {
+    "id": "kg39",
+    "name": "Кыргызстан Обондору GOLD",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radioplayer.kg/",
+    "mark": "G"
+  },
+  {
+    "id": "kg40",
+    "name": "Сүйүнчү FM DANCE",
+    "freq": "",
+    "country": "KG",
+    "urls": [],
+    "site": "https://radioplayer.kg/",
+    "mark": "D"
+  }
+]
